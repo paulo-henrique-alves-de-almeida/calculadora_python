@@ -3,7 +3,7 @@ import tkinter
 # criando a janela e configurando suas propriedades
 page = tkinter.Tk()
 page.title('Calculadora')
-page.geometry(f'236x320')
+page.geometry('236x320')
 page.resizable(False, False)
 page.config(bg = '#000')
 
@@ -31,6 +31,13 @@ def calc():
         result = eval(values)
         values = str(result)
         string_value.set(values)
+    # except ZeroDivisionError:
+    #     division_position = values.find(' / ')
+    #     if division_position > 0:
+
+    #     if  == '0':
+            
+    #     values = ''
     except:
         values = ''
         string_value.set('Erro.')
